@@ -1,6 +1,6 @@
 # Hi, I'm Shafana 👋
 
-🎯 Data Analyst | Python | SQL | Tableau | Power BI
+🎯 Data Analyst | Python | SQL | ML |Tableau | Power BI
 
 I’m an entry-level Data Analyst with a background in Biotechnology and hands-on experience in data analysis, visualization, and machine learning. I enjoy working with data to uncover insights and support data-driven decision-making.
 
@@ -38,7 +38,7 @@ Segmented patients based on claim behavior using RFM analysis to identify high-v
 
 ## 🌱 Currently Learning
 
-* Advanced SQL for data analysis
+* SQL for data analysis
 * Power BI dashboard optimization
 * End-to-end data analytics projects
 
